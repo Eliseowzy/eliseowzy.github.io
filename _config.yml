@@ -1,3 +1,16 @@
-theme: jekyll-theme-time-machine
-title: Wang Zhiyi (王之义)
-description: LLM application development & agent harness engineering — Rust / TypeScript
+title: Wang Zhiyi
+title_zh: 王之义
+description: Building agents that can reliably read and write real documents — agent harness, OOXML / LaTeX engines, evals. Rust / TypeScript.
+url: https://eliseowzy.github.io
+author: Wang Zhiyi
+github: Eliseowzy
+lang: en
+
+permalink: /:year/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md

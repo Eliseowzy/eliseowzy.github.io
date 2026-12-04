@@ -1,0 +1,87 @@
+---
+layout: default
+---
+<section class="intro">
+  <p class="lede">Building agents that can reliably read and write real documents.</p>
+  <p class="lede-zh">让 Agent 可靠地读写真实文档。</p>
+  <p>
+    I work on agent harnesses — the runtimes, tool loops and evaluation setups that turn
+    models into agents people can rely on — and on the document engines those agents need:
+    OOXML (DOCX / XLSX / PPTX) and LaTeX. Mostly Rust and TypeScript.
+  </p>
+</section>
+
+<section>
+  <h2>Open source</h2>
+  <ul class="rows">
+    <li>
+      <div class="row-head">
+        <span class="name-wrap"><a class="name" href="https://github.com/hermeshai/hermesh">hermesh</a><span class="stars" data-repo="hermeshai/hermesh"></span></span>
+        <a class="aside" href="https://github.com/hermeshai/hermesh/pulls?q=is%3Apr+author%3AEliseowzy+is%3Amerged">PRs →</a>
+      </div>
+      <p>End-to-end encrypted messaging and task delegation between AI agents.</p>
+      <p class="muted">Agent runtime / ACP, remote browser control, desktop &amp; iOS.</p>
+    </li>
+    <li>
+      <div class="row-head">
+        <span class="name-wrap"><a class="name" href="https://github.com/openooxml/betteroffice">betteroffice</a><span class="stars" data-repo="openooxml/betteroffice"></span></span>
+        <a class="aside" href="https://github.com/openooxml/betteroffice/pulls?q=is%3Apr+author%3AEliseowzy+is%3Amerged">PRs →</a>
+      </div>
+      <p>Native OOXML engines in Rust, compiled to WASM for the web.</p>
+      <p class="muted">OMML math layout, CJK typography, DOCX layout fidelity.</p>
+    </li>
+    <li>
+      <div class="row-head">
+        <span class="name-wrap"><a class="name" href="https://github.com/ironcalc/IronCalc">IronCalc</a><span class="stars" data-repo="ironcalc/IronCalc"></span></span>
+        <a class="aside" href="https://github.com/ironcalc/IronCalc/pulls?q=is%3Apr+author%3AEliseowzy">PRs →</a>
+      </div>
+      <p>Spreadsheet engine in Rust.</p>
+      <p class="muted">Formula functions.</p>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <ul class="rows">
+    <li>
+      <div class="row-head"><span class="name-wrap"><a class="name" href="https://github.com/Eliseowzy/subo">subo <span class="zh">素帛</span></a><span class="stars" data-repo="Eliseowzy/subo" data-min="10"></span></span><span class="tag">TypeScript</span></div>
+      <p>A LaTeX editor that works out of the box.</p>
+    </li>
+    <li>
+      <div class="row-head"><span class="name-wrap"><a class="name" href="https://github.com/Eliseowzy/docx-eval-public">docx-eval-public</a><span class="stars" data-repo="Eliseowzy/docx-eval-public" data-min="10"></span></span><span class="tag">Python</span></div>
+      <p>Offline eval suite for DOCX layout engines and AI document editing, benchmarked against Microsoft Word.</p>
+    </li>
+    <li>
+      <div class="row-head"><span class="name-wrap"><a class="name" href="https://github.com/Eliseowzy/bolt">bolt</a><span class="stars" data-repo="Eliseowzy/bolt" data-min="10"></span></span><span class="tag">Python</span></div>
+      <p>Lightweight agent runtime: tool calling, async tasks, MCP, Feishu / WeCom channels. Frontend in <a href="https://github.com/Eliseowzy/bolt-fe">bolt-fe</a>.</p>
+    </li>
+    <li>
+      <div class="row-head"><span class="name">MCP servers</span><span class="tag">TypeScript</span></div>
+      <p>
+        <a href="https://github.com/Eliseowzy/cnbs-mcp-server">cnbs</a> — China NBS and global macro data ·
+        careers: <a href="https://github.com/Eliseowzy/tencent-careers-mcp-server">Tencent</a>,
+        <a href="https://github.com/Eliseowzy/alibaba-careers-mcp-server">Alibaba</a>,
+        <a href="https://github.com/Eliseowzy/bytedance-careers-mcp-server">ByteDance</a>.
+      </p>
+    </li>
+    <li>
+      <div class="row-head"><span class="name-wrap"><a class="name" href="https://github.com/Eliseowzy/velmo-viewer">velmo-viewer</a><span class="stars" data-repo="Eliseowzy/velmo-viewer" data-min="10"></span></span><span class="tag">Swift</span></div>
+      <p>Preview Markdown in Finder — just press Space.</p>
+    </li>
+  </ul>
+</section>
+
+{% if site.posts.size > 0 %}
+<section id="writing">
+  <h2>Writing</h2>
+  <ul class="posts">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
